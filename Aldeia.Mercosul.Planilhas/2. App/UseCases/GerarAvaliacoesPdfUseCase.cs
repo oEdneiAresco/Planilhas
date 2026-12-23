@@ -60,7 +60,8 @@ namespace Aldeia.Mercosul.Planilhas.App
                 grupo,
                 danca,
                 tipo,
-                diretorioSaida);
+                diretorioSaida,
+                criarSubpastas);
         }
     }
 }

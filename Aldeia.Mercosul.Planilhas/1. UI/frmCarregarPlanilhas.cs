@@ -145,7 +145,63 @@ namespace Aldeia.Mercosul.Planilhas.UI
 
         private void btnGerarPlanilhas_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Não implementado ainda");
+            if (_grupos == null || !_grupos.Any())
+            {
+                MessageBox.Show(
+                    "Nenhum grupo foi carregado.",
+                    "Atenção",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
+                return;
+            }
+
+            using (var dialog = new FolderBrowserDialog())
+            {
+                dialog.Description = "Selecione a pasta para salvar as avaliações";
+
+                if (dialog.ShowDialog() != DialogResult.OK)
+                    return;
+
+                DialogResult escolha = MessageBox.Show(
+                    "Como deseja organizar os arquivos?\n\n" +
+                    "SIM: Criar subpastas por grupo.\n" +
+                    "NÃO: Salvar todos os PDFs na mesma pasta.",
+                    "Organização dos PDFs",
+                    MessageBoxButtons.YesNoCancel,
+                    MessageBoxIcon.Question);
+
+                if (escolha == DialogResult.Cancel)
+                    return;
+
+                bool criarSubpastas = escolha == DialogResult.Yes;
+
+                try
+                {
+                    var gerador = new PdfAvaliacaoGenerator();
+
+                    var useCase = new GerarAvaliacoesPdfUseCase(gerador);
+
+                    useCase.Executar(
+                        _grupos,
+                        dialog.SelectedPath,
+                        criarSubpastas);
+
+                    MessageBox.Show(
+                        "Arquivos gerados com sucesso!",
+                        "Concluído",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(
+                        "Erro ao gerar as avaliações:\n" + ex.Message,
+                        "Erro",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+                }
+            }
         }
 
         private bool GerarDadosGruposTela()

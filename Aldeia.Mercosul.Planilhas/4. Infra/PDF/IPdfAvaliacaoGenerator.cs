@@ -8,6 +8,7 @@ namespace Aldeia.Mercosul.Planilhas.Infra
             Grupo grupo,
             Danca danca,
             TipoAvaliacao tipo,
-            string diretorioSaida);
+            string diretorioSaida,
+            bool criarSubpastas);
     }
 }

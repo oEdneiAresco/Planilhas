@@ -14,7 +14,8 @@ namespace Aldeia.Mercosul.Planilhas.Infra
             Grupo grupo,
             Danca danca,
             TipoAvaliacao tipo,
-            string diretorioSaida)
+            string diretorioSaida,
+            bool criarSubpastas)
         {
             if (grupo == null)
                 throw new ArgumentNullException("grupo");
@@ -25,11 +26,22 @@ namespace Aldeia.Mercosul.Planilhas.Infra
             if (string.IsNullOrWhiteSpace(diretorioSaida))
                 throw new ArgumentException("Diretório de saída inválido.");
 
-            string pastaDestino = diretorioSaida;
-
             string nomeGrupo = LimparNomeArquivo(grupo.Nome);
 
             string nomeDanca = LimparNomeArquivo(danca.Nome);
+
+            string pastaDestino = diretorioSaida;
+
+            if (criarSubpastas)
+            {
+                pastaDestino = Path.Combine(
+                    diretorioSaida,
+                    nomeGrupo);
+            }
+
+            if (!Directory.Exists(pastaDestino))
+                Directory.CreateDirectory(pastaDestino);
+
 
             if (!Directory.Exists(pastaDestino))
                 Directory.CreateDirectory(pastaDestino);
