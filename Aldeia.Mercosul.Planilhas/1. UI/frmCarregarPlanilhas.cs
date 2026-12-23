@@ -21,6 +21,8 @@ namespace Aldeia.Mercosul.Planilhas.UI
         private ImportarGruposUseCase _useCase;
         private BindingList<GrupoGridViewModel> _binding;
 
+        private List<Grupo> _grupos;
+
 
         public frmCarregarPlanilhas()
         {
@@ -88,6 +90,23 @@ namespace Aldeia.Mercosul.Planilhas.UI
             });
         }
 
+        //private void btnBuscarPlanilha_Click(object sender, EventArgs e)
+        //{
+        //    ConfigiurarTela();
+
+        //    if (cmbAbas.SelectedValue == null)
+        //        return;
+
+        //    int indiceAba = (int)cmbAbas.SelectedValue;
+
+        //    var gruposVm = _useCase
+        //        .LerGruposPorAba(indiceAba)
+        //        .ToList();
+
+        //    _binding = new BindingList<GrupoGridViewModel>(gruposVm);
+        //    dtgvListaDeGrupos.DataSource = _binding;
+        //}
+
         private void btnBuscarPlanilha_Click(object sender, EventArgs e)
         {
             ConfigiurarTela();
@@ -97,8 +116,12 @@ namespace Aldeia.Mercosul.Planilhas.UI
 
             int indiceAba = (int)cmbAbas.SelectedValue;
 
-            var gruposVm = _useCase
-                .LerGruposPorAba(indiceAba)
+            _grupos = _useCase
+                .LerGruposDominioPorAba(indiceAba)
+                .ToList();
+
+            var gruposVm = _grupos
+                .Select(GrupoMapper.ToViewModel)
                 .ToList();
 
             _binding = new BindingList<GrupoGridViewModel>(gruposVm);
@@ -122,8 +145,13 @@ namespace Aldeia.Mercosul.Planilhas.UI
 
         private void btnGerarPlanilhas_Click(object sender, EventArgs e)
         {
+            MessageBox.Show("Não implementado ainda");
+        }
+
+        private bool GerarDadosGruposTela()
+        {
             if (_binding == null || !_binding.Any())
-                return;
+                return false;
 
             using (var dialog = new SaveFileDialog())
             {
@@ -131,7 +159,7 @@ namespace Aldeia.Mercosul.Planilhas.UI
                 dialog.FileName = "Grupos.pdf";
 
                 if (dialog.ShowDialog() != DialogResult.OK)
-                    return;
+                    return false;
 
                 var gerador = new PdfGruposGenerator();
                 var useCase = new GerarPdfGruposUseCase(gerador);
@@ -139,9 +167,18 @@ namespace Aldeia.Mercosul.Planilhas.UI
                 useCase.Executar(_binding, dialog.FileName);
             }
 
+            return true;
+        }
+
+        private void btnImprimiDadosTela_Click(object sender, EventArgs e)
+        {
+            bool flowControl = GerarDadosGruposTela();
+            if (!flowControl)
+            {
+                return;
+            }
 
             MessageBox.Show("PDF gerado com sucesso!");
         }
-
     }
 }

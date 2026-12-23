@@ -5,5 +5,8 @@
     <Setting Name="CaminhoPlanilha" Type="System.String" Scope="User">
       <Value Profile="(Default)">C:\INVERNADAS.xlsx</Value>
     </Setting>
+    <Setting Name="AmbienteDeDesenvolvimento" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
   </Settings>
 </SettingsFile>

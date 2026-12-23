@@ -9,6 +9,6 @@ namespace Aldeia.Mercosul.Planilhas.Domain
 {
     public class InterpretacaoAnu : QuesitoAvaliacaoBase
     {
-        public InterpretacaoAnu() : base("Interpretação", 2) { }
+        public InterpretacaoAnu() : base("Interpretação", 4) { }
     }
 }

@@ -11,6 +11,10 @@ namespace Aldeia.Mercosul.Planilhas.Domain
     {
         public static Danca Criar(string nomeDanca)
         {
+            // Guarda informação de ambiente de desenvolvimento
+            // 
+            bool _ambienteDeDesenvolvimento = Properties.Settings.Default.AmbienteDeDesenvolvimento;
+
             if (string.IsNullOrWhiteSpace(nomeDanca))
                 throw new ArgumentException("Dança inválida");
 
@@ -22,6 +26,12 @@ namespace Aldeia.Mercosul.Planilhas.Domain
                     return CriarAnu();
 
                 default:
+                    if (_ambienteDeDesenvolvimento) return new Danca("Qualquer", new IQuesitoAvaliacao[] {
+                                                                                                        new HarmoniaAnu(),
+                                                                                                        new CorrecaoAnu(),
+                                                                                                        new InterpretacaoAnu()
+                                                                                                    });;
+                    
                     throw new NotImplementedException(
                         $"Tipo de dança não suportado: {nomeDanca}");
             }
@@ -33,9 +43,9 @@ namespace Aldeia.Mercosul.Planilhas.Domain
                 "ANU",
                 new IQuesitoAvaliacao[]
                 {
-                new HarmoniaAnu(),
-                new CorrecaoAnu(),
-                new InterpretacaoAnu()
+                    new CorrecaoAnu(),
+                    new HarmoniaAnu(),
+                    new InterpretacaoAnu()
                 });
         }
     }

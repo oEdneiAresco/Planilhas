@@ -27,5 +27,10 @@ namespace Aldeia.Mercosul.Planilhas.App
 
             return grupos.Select(GrupoMapper.ToViewModel);
         }
+
+        public IEnumerable<Grupo> LerGruposDominioPorAba(int indiceAba)
+        {
+            return _leitor.LerAba(indiceAba);
+        }
     }
 }

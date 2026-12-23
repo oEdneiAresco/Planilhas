@@ -34,6 +34,7 @@
             this.btnBuscarPlanilha = new System.Windows.Forms.Button();
             this.dtgvListaDeGrupos = new System.Windows.Forms.DataGridView();
             this.btnGerarPlanilhas = new System.Windows.Forms.Button();
+            this.btnImprimiDadosTela = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dtgvListaDeGrupos)).BeginInit();
             this.SuspendLayout();
             // 
@@ -86,11 +87,23 @@
             this.btnGerarPlanilhas.UseVisualStyleBackColor = true;
             this.btnGerarPlanilhas.Click += new System.EventHandler(this.btnGerarPlanilhas_Click);
             // 
+            // btnImprimiDadosTela
+            // 
+            this.btnImprimiDadosTela.Enabled = false;
+            this.btnImprimiDadosTela.Location = new System.Drawing.Point(1565, 614);
+            this.btnImprimiDadosTela.Name = "btnImprimiDadosTela";
+            this.btnImprimiDadosTela.Size = new System.Drawing.Size(139, 35);
+            this.btnImprimiDadosTela.TabIndex = 5;
+            this.btnImprimiDadosTela.Text = "Imprimir Dados";
+            this.btnImprimiDadosTela.UseVisualStyleBackColor = true;
+            this.btnImprimiDadosTela.Click += new System.EventHandler(this.btnImprimiDadosTela_Click);
+            // 
             // frmCarregarPlanilhas
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1716, 688);
+            this.Controls.Add(this.btnImprimiDadosTela);
             this.Controls.Add(this.btnGerarPlanilhas);
             this.Controls.Add(this.dtgvListaDeGrupos);
             this.Controls.Add(this.btnBuscarPlanilha);
@@ -113,5 +126,6 @@
         private System.Windows.Forms.Button btnBuscarPlanilha;
         private System.Windows.Forms.DataGridView dtgvListaDeGrupos;
         private System.Windows.Forms.Button btnGerarPlanilhas;
+        private System.Windows.Forms.Button btnImprimiDadosTela;
     }
 }

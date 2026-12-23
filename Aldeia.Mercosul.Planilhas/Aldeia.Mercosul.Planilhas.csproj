@@ -106,6 +106,7 @@
     <Compile Include="2. App\DTOs\GrupoViewModel.cs" />
     <Compile Include="2. App\DTOs\PlanilhaInfo.cs" />
     <Compile Include="2. App\GoogleConnect.cs" />
+    <Compile Include="2. App\Interfaces\IGeradorPdfAvaliacoes.cs" />
     <Compile Include="2. App\Interfaces\IGeradorPdfGrupos.cs" />
     <Compile Include="2. App\Mappers\GrupoMapper.cs" />
     <Compile Include="2. App\UseCases\GerarAvaliacoesPdfUseCase.cs" />
@@ -127,6 +128,7 @@
     <Compile Include="3. Domain\ValueObjects\Danca.cs" />
     <Compile Include="4. Infra\Excel\LeitorDeGruposExcel.cs" />
     <Compile Include="4. Infra\PDF\IPdfAvaliacaoGenerator.cs" />
+    <Compile Include="4. Infra\PDF\PdfAvaliacaoGenerator.cs" />
     <Compile Include="4. Infra\PDF\PdfGruposGenerator.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

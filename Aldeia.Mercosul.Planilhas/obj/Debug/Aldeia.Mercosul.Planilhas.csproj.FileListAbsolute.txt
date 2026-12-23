@@ -142,7 +142,6 @@ C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilha
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\System.Memory.xml
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\System.Numerics.Vectors.xml
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
-C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\obj\Debug\Aldeia.Mercosul.Planilhas.csproj.CopyComplete
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\runtimes\linux-arm64\native\libqpdf.so
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\runtimes\linux-arm64\native\libQuestPdfSkia.so
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\runtimes\linux-musl-x64\native\libqpdf.so
@@ -167,3 +166,4 @@ C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilha
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\runtimes\win-x86\native\zlib1.dll
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\QuestPDF.dll
 C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\bin\Debug\QuestPDF.xml
+C:\Users\ednei\Documents\Aresço\Repositorios\Planilhas\Aldeia.Mercosul.Planilhas\obj\Debug\Aldeia.M.817D44C6.Up2Date
