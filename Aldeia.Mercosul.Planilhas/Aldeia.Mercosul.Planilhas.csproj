@@ -127,6 +127,7 @@
     <Compile Include="3. Domain\Quesitos\Anu\InterpretacaoAnu.cs" />
     <Compile Include="3. Domain\ValueObjects\Danca.cs" />
     <Compile Include="4. Infra\Excel\LeitorDeGruposExcel.cs" />
+    <Compile Include="4. Infra\PDF\Avaliacoes\Anu\PdfCorrecaoAnu.cs" />
     <Compile Include="4. Infra\PDF\IPdfAvaliacaoGenerator.cs" />
     <Compile Include="4. Infra\PDF\PdfAvaliacaoGenerator.cs" />
     <Compile Include="4. Infra\PDF\PdfGruposGenerator.cs" />
