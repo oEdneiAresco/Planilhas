@@ -42,10 +42,6 @@ namespace Aldeia.Mercosul.Planilhas.Infra
             if (!Directory.Exists(pastaDestino))
                 Directory.CreateDirectory(pastaDestino);
 
-
-            if (!Directory.Exists(pastaDestino))
-                Directory.CreateDirectory(pastaDestino);
-
             string nomeArquivo = string.Format(
                 "{0}_{1}_{2}.pdf",
                 nomeGrupo,
