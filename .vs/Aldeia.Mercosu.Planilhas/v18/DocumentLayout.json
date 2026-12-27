@@ -1,121 +1,125 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\",
+  "WorkspaceRootPath": "C:\\DevRepo\\Planilhas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|c:\\users\\ednei\\documents\\ares\u00E7o\\repositorios\\planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\geraravaliacoespdfusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\usecases\\geraravaliacoespdfusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\ipdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\ipdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\enums\\tipoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\enums\\tipoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfgruposgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfgruposgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfavaliacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfavaliacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\factories\\dancafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\factories\\dancafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\factories\\dancafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\valueobjects\\danca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\1. ui\\frmcarregarplanilhas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\geraravaliacoespdfusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\usecases\\geraravaliacoespdfusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\ipdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\ipdfavaliacaogenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\enums\\tipoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\enums\\tipoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfgruposgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\pdf\\pdfgruposgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfavaliacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfavaliacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\valueobjects\\danca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\valueobjects\\danca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\iquesitoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\iquesitoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\quesitos\\iquesitoavaliacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\quesitoavaliacaobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\quesitoavaliacaobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\quesitos\\quesitoavaliacaobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\interpretacaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\interpretacaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\interpretacaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\correcaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\correcaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\correcaoanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\harmoniaanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\harmoniaanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\quesitos\\anu\\harmoniaanu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\importargruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\importargruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\usecases\\importargruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\mappers\\grupomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\mappers\\grupomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\mappers\\grupomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\excel\\leitordegruposexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\4. infra\\excel\\leitordegruposexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\4. infra\\excel\\leitordegruposexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\grupoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\grupoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\dtos\\grupoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\models\\grupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\models\\grupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\models\\grupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\gerarpdfgruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\usecases\\gerarpdfgruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\usecases\\gerarpdfgruposusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfgrupos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfgrupos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\interfaces\\igeradorpdfgrupos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\ileitorplanilhagrupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\interfaces\\ileitorplanilhagrupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\interfaces\\ileitorplanilhagrupo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\1. ui\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\1. ui\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\1. ui\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\models\\entidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\3. domain\\models\\entidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\3. domain\\models\\entidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\googleconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\googleconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\googleconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\avaliacaocontextodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\avaliacaocontextodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\dtos\\avaliacaocontextodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\planilhainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|C:\\DevRepo\\Planilhas\\aldeia.mercosul.planilhas\\2. app\\dtos\\planilhainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FFFBF078-0426-483B-81DC-642DC61DA49A}|Aldeia.Mercosul.Planilhas\\Aldeia.Mercosul.Planilhas.csproj|solutionrelative:aldeia.mercosul.planilhas\\2. app\\dtos\\planilhainfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -126,49 +130,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PdfAvaliacaoGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
-              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
-              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAwB4AAAA9AAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "frmCarregarPlanilhas.cs [Design]",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
+              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs [Design]",
+              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T02:57:18.184Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-26T16:24:56.687Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "IPdfAvaliacaoGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\IPdfAvaliacaoGenerator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T00:43:07.835Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-23T00:43:07.835Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "IGeradorPdfAvaliacoes.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfAvaliacoes.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -176,37 +171,64 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "frmCarregarPlanilhas.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\1. UI\\frmCarregarPlanilhas.cs",
               "ViewState": "AgIAAJYAAAAAAAAAAAAmwMwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-20T23:47:58.647Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GerarAvaliacoesPdfUseCase.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
+              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
+              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T00:49:59.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DancaFactory.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
+              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs*",
+              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-20T23:47:58.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "GerarAvaliacoesPdfUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
-              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
-              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarAvaliacoesPdfUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAJAAAAAAAAAA==",
+              "Title": "PdfAvaliacaoGenerator.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
+              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
+              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfAvaliacaoGenerator.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwB4AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T00:49:59.21Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-23T02:57:18.184Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "PdfGruposGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\4. Infra\\PDF\\PdfGruposGenerator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -214,11 +236,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "TipoAvaliacao.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Enums\\TipoAvaliacao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -226,11 +248,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "QuesitoAvaliacaoBase.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\QuesitoAvaliacaoBase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -238,11 +260,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Danca.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\ValueObjects\\Danca.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -250,11 +272,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "InterpretacaoAnu.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\InterpretacaoAnu.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -262,23 +284,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "DancaFactory.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
-              "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
-              "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Factories\\DancaFactory.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAiwC8AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-20T23:47:58.643Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "IQuesitoAvaliacao.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\IQuesitoAvaliacao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -286,11 +296,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "CorrecaoAnu.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\CorrecaoAnu.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -298,11 +308,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "HarmoniaAnu.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Quesitos\\Anu\\HarmoniaAnu.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -310,11 +320,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "ImportarGruposUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\ImportarGruposUseCase.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -322,23 +332,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "App.config",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\App.config",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\App.config",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\App.config",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\App.config",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\App.config",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\App.config",
               "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-09-20T23:47:58.236Z"
+              "WhenOpened": "2026-09-20T23:47:58.236Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "GrupoViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\GrupoViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -346,11 +358,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "Grupo.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Grupo.cs",
               "ViewState": "AgIAABQAAAAAAAAAAADwvzEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -358,11 +370,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "GrupoMapper.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\Mappers\\GrupoMapper.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -370,11 +382,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "GerarPdfGruposUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\UseCases\\GerarPdfGruposUseCase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -382,11 +394,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "LeitorDeGruposExcel.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\4. Infra\\Excel\\LeitorDeGruposExcel.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAiwDsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -394,11 +406,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "IGeradorPdfGrupos.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\IGeradorPdfGrupos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -406,11 +418,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\Program.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\Program.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\Program.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\Program.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\Program.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -418,11 +430,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "ILeitorPlanilhaGrupo.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\Interfaces\\ILeitorPlanilhaGrupo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -430,11 +442,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Entidade.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\3. Domain\\Models\\Entidade.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -442,11 +454,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "frmHome.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\1. UI\\frmHome.cs",
               "ViewState": "AQIAAAoAAAAAAAAAAAAAABoAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
@@ -454,11 +466,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "GoogleConnect.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\GoogleConnect.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA/AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -466,11 +478,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "AvaliacaoContextoDto.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\AvaliacaoContextoDto.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -478,11 +490,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "PlanilhaInfo.cs",
-              "DocumentMoniker": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
+              "DocumentMoniker": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
               "RelativeDocumentMoniker": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
-              "ToolTip": "C:\\Users\\ednei\\Documents\\Ares\u00E7o\\Repositorios\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
+              "ToolTip": "C:\\DevRepo\\Planilhas\\Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
               "RelativeToolTip": "Aldeia.Mercosul.Planilhas\\2. App\\DTOs\\PlanilhaInfo.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

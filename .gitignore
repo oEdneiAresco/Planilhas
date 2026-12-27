@@ -20,3 +20,5 @@ Aldeia.Mercosul.Planilhas/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cac
 .vs/Aldeia.Mercosu.Planilhas/FileContentIndex/3515bd65-6312-400c-a507-b2fa804c249c.vsidx
 .vs/Aldeia.Mercosu.Planilhas/FileContentIndex/5f00d7e0-a868-44bb-860a-8c2013505ed2.vsidx
 *.vsidx
+*.cache
+*.cache

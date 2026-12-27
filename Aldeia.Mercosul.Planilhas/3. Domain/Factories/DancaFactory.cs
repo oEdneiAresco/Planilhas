@@ -26,7 +26,7 @@ namespace Aldeia.Mercosul.Planilhas.Domain
                     return CriarAnu();
 
                 default:
-                    if (_ambienteDeDesenvolvimento) return new Danca("Qualquer", new IQuesitoAvaliacao[] {
+                    if (_ambienteDeDesenvolvimento) return new Danca(nomeDanca, new IQuesitoAvaliacao[] {
                                                                                                         new HarmoniaAnu(),
                                                                                                         new CorrecaoAnu(),
                                                                                                         new InterpretacaoAnu()
